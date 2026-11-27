@@ -1,0 +1,63 @@
+{
+  "collectedOn": "2026-11-03",
+  "purpose": "Portfolio assets and initial source research",
+  "notes": "The usedAssets list contains the actual portfolio files. The assets list records earlier source research only; those raw logo/product downloads are not featured. Screenshots are unedited browser captures. No client revenue or paid-relationship claims are made.",
+  "usedAssets": [
+    {"path":"dist/assets/projectflo-desktop.png","source":"https://projectflow-gd.vercel.app/","method":"Unedited browser screenshot at 1440 by 1080, captured 2026-11-15"},
+    {"path":"dist/assets/financeos-desktop.png","source":"https://financeos-gd.vercel.app/","method":"Unedited browser screenshot at 1440 by 1080, captured 2026-11-15"},
+    {"path":"dist/assets/dayflow-windows.png","source":"../dayflow/.qa-0.2.1-smoke/desktop.png","method":"Unedited actual Windows app screenshot from v0.2.1 smoke checks. Android view is a CSS illustration derived from MainActivity.kt, labelled as illustrative sample content."},
+    {"path":"dist/assets/holladealz-desktop.png","source":"https://holladealz-v2.vercel.app/","method":"Unedited browser capture at 1440 by 1080; current website supplied by the user"},
+    {"path":"dist/assets/scent-zamani-desktop.png","source":"https://www.scentzamani.com/","method":"Unedited browser capture at 1440 by 1080"},
+    {"path":"dist/assets/random-picks-desktop.png","source":"https://www.randompicksng.com/","method":"Unedited browser capture at 1440 by 1080"},
+    {"path":"dist/assets/tilawah-desktop.png","source":"../islam-sobhi-quran/dist/","method":"Unedited local browser capture at 1440 by 1080; self-directed project"},
+    {"path":"dist/assets/gazi-dev-profile.png","source":"../branding/gazi-dev-whatsapp-profile.png","method":"Existing Gazi Dev brand image"},
+    {"path":"dist/assets/manrope.ttf","source":"https://raw.githubusercontent.com/google/fonts/main/ofl/manrope/Manrope%5Bwght%5D.ttf","license":"SIL Open Font License 1.1; see dist/assets/MANROPE-LICENSE.txt"}
+  ],
+  "assets": [
+    {
+      "project": "Scent Zamani",
+      "liveUrl": "https://www.scentzamani.com/",
+      "sourceUrl": "https://www.scentzamani.com/logo.jpg",
+      "discoveredIn": "https://www.scentzamani.com/",
+      "localPath": "C:/Users/aboju/Documents/proj/prospects/2026-11-03/portfolio-assets-source/scentzamani-logo.jpg",
+      "alt": "Scent Zamani logo in navy, red, and orange",
+      "role": "Homepage hero and Open Graph image",
+      "recommendedPreview": true
+    },
+    {
+      "project": "Random Picks NG",
+      "liveUrl": "https://www.randompicksng.com/",
+      "sourceUrl": "https://www.randompicksng.com/rplogo.png",
+      "discoveredIn": "https://www.randompicksng.com/",
+      "localPath": "C:/Users/aboju/Documents/proj/prospects/2026-11-03/portfolio-assets-source/randompicksng-logo.png",
+      "alt": "Random Picks NG shopping bag logo with the line Shop random. Love every pick",
+      "role": "Homepage hero brand image",
+      "recommendedPreview": true
+    },
+    {
+      "project": "Random Picks NG",
+      "liveUrl": "https://www.randompicksng.com/",
+      "sourceUrl": "https://dihqoixcfwkeconqabgq.supabase.co/storage/v1/object/public/product-images/6/7b31c4f8-985a-49b1-ba90-9241b3af8f20.webp",
+      "discoveredIn": "https://www.randompicksng.com/",
+      "localPath": "C:/Users/aboju/Documents/proj/prospects/2026-11-03/portfolio-assets-source/randompicksng-watch.webp",
+      "alt": "H7 Ultra smartwatch product photo from Random Picks NG",
+      "role": "Featured product image",
+      "recommendedPreview": false
+    },
+    {
+      "project": "HollaDealz NG",
+      "liveUrl": "https://holladealz-api.onrender.com/",
+      "sourceUrl": "https://holladealz.com.ng/wp-content/uploads/2025/03/WhatsApp-Image-2025-03-05-at-12.18.38-AM-1434x1536.jpeg",
+      "discoveredIn": "https://holladealz-api.onrender.com/api/products",
+      "localPath": "C:/Users/aboju/Documents/proj/prospects/2026-11-03/portfolio-assets-source/holladealz-watch.jpeg",
+      "alt": "Z85 Max luxury smartwatch with three strap options from HollaDealz NG",
+      "role": "First image of the live storefront's featured product",
+      "recommendedPreview": true
+    }
+  ],
+  "liveUrlChecks": [
+    {"project": "Scent Zamani", "url": "https://www.scentzamani.com/", "status": 200},
+    {"project": "Random Picks NG", "url": "https://www.randompicksng.com/", "status": 200},
+    {"project": "HollaDealz NG", "url": "https://holladealz-api.onrender.com/", "status": 200}
+  ]
+}

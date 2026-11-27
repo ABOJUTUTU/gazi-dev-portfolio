@@ -1,0 +1,21 @@
+{
+  "version": "0.2.1",
+  "releases": [
+    {
+      "platform": "Android",
+      "file": "Dayflow-Android-0.2.1.apk",
+      "version": "0.2.1",
+      "url": "https://uytodwc8xbowu4ky.public.blob.vercel-storage.com/dayflow/0.2.1/Dayflow-Android-0.2.1.apk?download=1",
+      "bytes": 21240640,
+      "sha256": "162d474d72780d9e41b779e2bfa40a022fe5f53817497a91906fd807b102bbba"
+    },
+    {
+      "platform": "Windows",
+      "file": "Dayflow-Setup-0.2.1.exe",
+      "version": "0.2.1",
+      "url": "https://uytodwc8xbowu4ky.public.blob.vercel-storage.com/dayflow/0.2.1/Dayflow-Setup-0.2.1.exe?download=1",
+      "bytes": 112376526,
+      "sha256": "0c8161ad7daeb52eadd065f3b6a01e48252b6830a2c27e7d908a6c017a300581"
+    }
+  ]
+}
